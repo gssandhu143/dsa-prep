@@ -46,7 +46,6 @@ you ticked is lost. Change the start date in **Settings → Schedule**.
 3. Skip a day honestly rather than doubling up. The plan is built to move.
 4. Never schedule into GATE's slots.
 
-`plan/archive/v1-26-week/` holds the original May–Nov 2026 plan; `prompt.md` is the coaching persona for Claude Code sessions here.
 
 ## Host your own copy
 

@@ -6,18 +6,18 @@ STAR stories, leadership principle coverage, rehearsal status. Updated weekly.
 
 ## 10 Story Slots
 
-| # | Slot type | Working story (Privafy incident) | Note file | Draft done | Rehearsed (last date) | Timed under 2 min | Confident (1-5) |
+| # | Slot type | Working story (from your work) | Note file | Draft done | Rehearsed (last date) | Timed under 2 min | Confident (1-5) |
 |---|-----------|-----------------------------------|-----------|------------|-----------------------|---------------------|------------------|
-| 1 | Massive scaling / impact | EDR simulator → 12K clients, 120K events/sec | `notes/behavioral/stories/01-edr-scaling.md` | no | — | no | 1 |
-| 2 | Ambiguous problem, you defined it | Telemetry validation framework from scratch | `notes/behavioral/stories/02-telemetry-framework.md` | no | — | no | 1 |
-| 3 | Technical depth / debugging | (pick a specific bug story) | `notes/behavioral/stories/03-debug.md` | no | — | no | 1 |
-| 4 | Conflict / disagreement | (pick a PM or engineer story) | `notes/behavioral/stories/04-conflict.md` | no | — | no | 1 |
-| 5 | Failure / mistake you owned | (pick a real one) | `notes/behavioral/stories/05-failure.md` | no | — | no | 1 |
-| 6 | Mentorship / hiring | (junior onboarding / PR reviews / docs) | `notes/behavioral/stories/06-mentorship.md` | no | — | no | 1 |
-| 7 | Cross-team / customer-facing | (AWS provisioning / product collab) | `notes/behavioral/stories/07-cross-team.md` | no | — | no | 1 |
-| 8 | Process / standards improvement | Jenkins regression pipelines + automated reporting | `notes/behavioral/stories/08-process.md` | no | — | no | 1 |
-| 9 | Learning / curiosity | Picking up Go from scratch / K8s for project | `notes/behavioral/stories/09-learning.md` | no | — | no | 1 |
-| 10 | Long-term persistence | EDR sim multi-quarter evolution | `notes/behavioral/stories/10-persistence.md` | no | — | no | 1 |
+| 1 | Massive scaling / impact | (pick a story from your own work) | `notes/behavioral/stories/01-massive-scaling.md` | no | — | no | 1 |
+| 2 | Ambiguous problem, you defined it | (pick a story from your own work) | `notes/behavioral/stories/02-ambiguous-problem-you-defined-it.md` | no | — | no | 1 |
+| 3 | Technical depth / debugging | (pick a story from your own work) | `notes/behavioral/stories/03-technical-depth.md` | no | — | no | 1 |
+| 4 | Conflict / disagreement | (pick a story from your own work) | `notes/behavioral/stories/04-conflict.md` | no | — | no | 1 |
+| 5 | Failure / mistake you owned | (pick a story from your own work) | `notes/behavioral/stories/05-failure.md` | no | — | no | 1 |
+| 6 | Mentorship / hiring | (pick a story from your own work) | `notes/behavioral/stories/06-mentorship.md` | no | — | no | 1 |
+| 7 | Cross-team / customer-facing | (pick a story from your own work) | `notes/behavioral/stories/07-cross-team.md` | no | — | no | 1 |
+| 8 | Process / standards improvement | (pick a story from your own work) | `notes/behavioral/stories/08-process.md` | no | — | no | 1 |
+| 9 | Learning / curiosity | (pick a story from your own work) | `notes/behavioral/stories/09-learning.md` | no | — | no | 1 |
+| 10 | Long-term persistence | (pick a story from your own work) | `notes/behavioral/stories/10-long-term-persistence.md` | no | — | no | 1 |
 
 ---
 
@@ -86,7 +86,7 @@ Mark `ready` when you can answer with a tagged story without thinking.
 | Time you missed a deadline | 5 | no |
 | Time you had to push back | 4 | no |
 | Where do you see yourself in 5 years? | — | no |
-| Why are you leaving Privafy? | — | no |
+| Why are you leaving your current company? | — | no |
 
 ---
 
